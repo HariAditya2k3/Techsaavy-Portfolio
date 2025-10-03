@@ -21,78 +21,25 @@ export default function Home() {
   const events = [
   
     {
-      imgSrc: "/ev1.png",
-      title: "A workshop on AR/VR Design",
-      description: "Registrations Closed",
-      participants: "1",
-      amount: "₹100",
-      prize: "nil",
-      venue: "TRP Auditorium Hall",
-      date: "March 10, 2025",
+      imgSrc: "/dev-arena.jpg", // Ensure this image is in the public folder
+      title: "Dev Arena - 24 Hours Hackathon",
+      description: "Registrations Open",
+      participants: "2 - 4",
+      amount: "₹600",
+      date: "October 16, 2025",
       time: "9:00 AM",
+      prize: "₹1,00,000 Worth of Prizes",
+      venue: "Easwari College of Engineering",
 
 
-      registrationLink: null,
-      isClosed: true,
-    },
-    {
-      imgSrc: "/ev2.png",
-      title: "Competitive Coding Contest",
-      description: "Registrations Closed",
-      participants: "1",
-      amount: "₹100",
-      prize: "Win exciting gadgets and prizes!",
-      venue: "Lab 1, IT Block",
-      date: "March 11, 2025",
-      time: "10:00 AM",
-      registrationLink: null, // Remove link
-      isClosed: true, // Mark as closed
-
-    },
-    {
-      imgSrc: "/ev3.png",
-      title: "CTRL+FIX",
-      description: "Registrations Closed",
-      participants: "2",
-      amount: "₹100/team",
-      prize: "Win exciting gadgets and prizes!",
-      venue: "Lab 2, IT Block",
-      date: "March 12, 2025",
-      time: "10:00 AM",
-      registrationLink: null, // Remove link
-      isClosed: true, // Mark as closed
-    },
-    {
-      imgSrc: "/ev4.png",
-      title: "Hackathon",
-      description: "Registrations Closed",
-      participants: "—",
-      amount: "—",
-      prize: "—",
-      venue: "Hi-Tech Hall-2",
-      date: "March 13, 2025",
-      time: "10:00 AM",
-      registrationLink: null, // Remove link
-      isClosed: true, // Mark as closed
-    },
-    {
-      imgSrc: "/ev5.png",
-      title: "Paper Presentation",
-      description: "Present your ideas and research to a knowledgeable audience!",
-      participants: "2-4",
-      amount: "₹200/team",
-      prize: "Win a cash prize of worth ₹ 2000 for winner-up",
-      venue: "Hi-Tech Hall-2",
-      date: "March 14, 2025",
-      time: "10:00 AM",
-      registrationLink: null, // Remove link
-      isClosed: true, // Mark as closed
+      registrationLink: "https://dev-arena-one.vercel.app/",
+      isClosed: false, // New property to indicate closed registration
     },
   ];
 
   return (
-    <div className={`${inter.className} min-h-screen bg-black text-white p-4`}>
-      <div className="grid gap-8 sm:grid-cols-2 md:grid-cols-3">
+    <div className={`${inter.className} min-h-screen bg-black text-white flex items-center justify-center p-4`}>
+      <div className="max-w-md w-full">
         {events.map((event, index) => (
           <div
             key={index}

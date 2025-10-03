@@ -17,20 +17,15 @@ const TitleCard = () => {
   }, []);
 
   return (
-    <div className="
-      relative flex items-center justify-between min-h-[400px] p-8 rounded-2xl 
-      shadow-2xl bg-cover bg-center transition-all duration-500
-      before:absolute before:inset-0 before:bg-black/30 before:rounded-2xl
-      transform perspective-[1200px] hover:rotate-x-[8deg] hover:rotate-y-[8deg]
-      hover:scale-[1.05] hover:shadow-[0_0_25px_rgba(255,0,0,0.8)]
-      after:absolute after:w-full after:h-full after:top-0 after:left-0 after:rounded-2xl 
-      after:border-[3px] after:border-transparent hover:after:border-red-600 overflow-hidden"
-      style={{
-        backgroundImage: isMobile ? "url('/Techsaavysm.gif')" : "url('/Techsaavy.gif')",
-      }}
-    >
-      <div className="relative z-10 pr-6">
+    <div className="relative min-h-[200px] p-8 rounded-2xl shadow-2xl bg-black">
+      <div className="relative z-10">
         <FloatingNavDemo />
+      </div>
+      
+      <div className="flex items-center justify-center mt-8">
+        <h1 className="text-4xl md:text-6xl font-bold text-red-600 animate-pulse">
+          Register Soon
+        </h1>
       </div>
     </div>
   );
